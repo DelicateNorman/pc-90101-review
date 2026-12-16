@@ -1,0 +1,41 @@
+Rows and columns agree. CSS, ranks 428, row weights 12, parity identities and translations OK.
+X0 weight 38, zero syndrome, rank 428 -> 429; odd overlaps with tags [0, 1, 2, 3, 4, 5, 6]
+X0 four-source nullities [(0, 459), (3, 93), (4, 191), (6, 76), (7, 35), (8, 28), (9, 35), (10, 33), (11, 4), (12, 20), (13, 21), (14, 2), (16, 12), (17, 4), (18, 1), (20, 4), (22, 2)]
+Z1 weight 38, zero syndrome, rank 428 -> 429; odd overlaps with tags [3, 4, 5, 6, 7]
+Z1 four-source nullities [(0, 437), (3, 97), (4, 211), (6, 73), (7, 32), (8, 30), (9, 41), (10, 38), (11, 3), (12, 27), (13, 16), (16, 9), (17, 3), (18, 3)]
+5 1346
+6 996
+7 564
+8 258
+9 97
+10 30
+11 7
+12 1
+5 2856 requirements 18378360
+6 6198 requirements 3068010
+size 12 6198 occupied-set orbits
+Rejected 10 invalid supports and 10 damaged incidence tables.
+5 2856 requirements 18378360
+Rejected missing size 12 and missing high-set schedules.
+Matrices distinguish both adjacent cases.
+X0 size, inserts, probes, matches, affine assignments, occurrences at 40, rows with 38
+5 0 315473760 150 150 0 0
+6 315473760 65973600 121035 461304 0 0
+7 65973600 83821657920 5174327 1321532105 314 0
+8 5811274560 5811274560 30250451 1728531226 222 23
+9 1819272000 195921600000 405887391 16927217295 306 85
+10 12166103040 35810896896 65377917 378839676 0 0
+11 0 74868326400 22585507 92970175 0 0
+12 6499074048 6499074048 14502 3160270 0 0
+X0 total assignments 20452712201
+Z1 size, inserts, probes, matches, affine assignments, occurrences at 40, rows with 38
+5 0 315473760 0 0 0 0
+6 315473760 65973600 9867 6849280 16 0
+7 65973600 83821657920 1053241 1134505346 562 27
+8 5811274560 5811274560 3612888 2130097101 479 33
+9 1819272000 195921600000 71611245 9750488250 229 3
+10 12166103040 35810896896 8345430 5677407445 10 0
+11 0 74868326400 5685764 6008093320 0 0
+12 6499074048 6499074048 6771 1232182 0 0
+Z1 total assignments 24708672924
+Rejected 40 damaged transcripts. Replay needed for the lower bounds.

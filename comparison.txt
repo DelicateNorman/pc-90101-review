@@ -1,0 +1,11 @@
+X published support OK. Difference weight 12 in stabilizer space.
+Difference equals X stabilizer rows 224 + 242 + 260 (zero-based Julia block layout).
+X exceptional record (1254, 135368, 7, 27)
+totals [5629366190, 5409263184, 307094093]
+(0, 1, 6, 11, 15) dimension 7 nontrivial 64 minimum 70
+orbits 2856 logical orbits of source sets 1 minimum 70
+Z published support OK. Difference weight 0 in stabilizer space.
+Z exceptional record (1952, 164162, 9, 55)
+totals [4869840374, 4685921350, 290052350]
+(0, 2, 9, 11, 13) dimension 9 nontrivial 256 minimum 60
+orbits 2856 logical orbits of source sets 1 minimum 60
